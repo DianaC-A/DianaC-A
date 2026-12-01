@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:th3dina@gmail.com"><img src="https://img.shields.io/badge/Email-%23D14836.svg?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  
   <a href="https://github.com/DianaC-A"><img alt="Visitors" src="https://visitor-badge.laobi.icu/badge?page_id=DianaC-A.DianaC-A&left_color=1f2937&right_color=FF007F"></a>
 </p>
 
