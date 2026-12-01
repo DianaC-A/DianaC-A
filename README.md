@@ -1,72 +1,95 @@
 <div align="center">
 
-# Hi, I'm Diana 
+# `DIANA // DianaC-A`
 
-### Systems Engineering Student · Exploring Software, Architecture & Tech
+`systems engineering · exploring code, architecture & real-world trade-offs`
 
-> *"Construyendo, probando y entendiendo cómo funcionan los sistemas por dentro — sin encasillarme en una sola etiqueta."*
+<br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-DianaC--A-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DianaC-A)
-[![Email](https://img.shields.io/badge/Email-th3dina%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:th3dina@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-DianaC--A-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/DianaC-A)
+[![Email](https://img.shields.io/badge/Email-th3dina%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=E4E4E7)](mailto:th3dina@gmail.com)
+[![Base](https://img.shields.io/badge/Base-Localhost-09090B?style=flat-square)](#)
 
 </div>
 
----
+<br>
 
-## Snapshot
-
-| Aspecto | Enfoque actual |
-| :--- | :--- |
-| **Formación** | Estudiante de Ingeniería en Sistemas (etapa de exploración activa) |
-| **Intereses** | Desarrollo de software, arquitectura, automatización, bases de datos y flujo con IA |
-| **Estilo de trabajo** | Práctico, iterativo, aprendiendo con proyectos reales y documentación |
-| **Estado** | Descubriendo áreas y construyendo base sólida para el mundo profesional |
+> *"Not a pessimist. A sarcastic realist — testing things locally, reading docs, and figuring out what actually works."*
 
 ---
 
-## Featured & Recent Repositories
+### `now()`
 
-| Proyecto | Enfoque | Enlace |
+* **Student & builder:** Studying Systems Engineering, exploring different paths instead of pretending I already have one fixed label.
+* **How I learn:** Breaking things in local environments, reading references, building small pieces, and iterating.
+* **Current stance:** Open-minded about areas and career paths, pragmatic about what has real demand and makes sense to build.
+
+---
+
+### `repositories`
+
+| Repo | What it is | Link |
 | :--- | :--- | :--- |
-| **dian-portfolio** | Portafolio personal y vitrina de proyectos | [Ver repo →](https://github.com/DianaC-A/dian-portfolio) |
-| **Academic-Task-Manager** | Gestión de tareas y organización académica | [Ver repo →](https://github.com/DianaC-A/Academic-Task-Manager) |
-| **CoffeCore** | Proyecto web desarrollado en práctica universitaria | [Ver repo →](https://github.com/DianaC-A/CoffeCore) |
-| **room13** | Aplicación web enfocada en estructura y funcionalidad | [Ver repo →](https://github.com/DianaC-A/room13) |
-| **mini-api-usuarios** | API REST ligera para gestión de usuarios | [Ver repo →](https://github.com/DianaC-A/mini-api-usuarios) |
+| **`dian-portfolio`** | Personal portfolio & project index | [`open →`](https://github.com/DianaC-A/dian-portfolio) |
+| **`Academic-Task-Manager`** | Academic task & workflow tracker | [`open →`](https://github.com/DianaC-A/Academic-Task-Manager) |
+| **`CoffeCore`** | Web project from university practice | [`open →`](https://github.com/DianaC-A/CoffeCore) |
+| **`room13`** | Web app exploring layout & behavior | [`open →`](https://github.com/DianaC-A/room13) |
+| **`mini-api-usuarios`** | Lightweight REST API for user management | [`open →`](https://github.com/DianaC-A/mini-api-usuarios) |
 
-> *Parte de mis prácticas universitarias, borradores y pruebas rápidas se mantienen en repositorios privados mientras maduran.*
+<details>
+<summary><code>private &amp; in-progress work</code></summary>
+<br>
+
+Coursework, quick experiments, and rough drafts stay private or local until they're worth showing.
+
+</details>
 
 ---
 
-## Tech Stack & Workflow
+### `stack`
 
-### Languages
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<details open>
+<summary><code>languages</code></summary>
+<br>
 
-### Frameworks, Platforms & Data
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=E5E7EB)
+![Python](https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=E5E7EB)
+![PHP](https://img.shields.io/badge/PHP-1F2937?style=flat-square&logo=php&logoColor=E5E7EB)
+![C#](https://img.shields.io/badge/C%23-1F2937?style=flat-square&logo=csharp&logoColor=E5E7EB)
+![CSS3](https://img.shields.io/badge/CSS3-1F2937?style=flat-square&logo=css3&logoColor=E5E7EB)
 
-### Tools, IDEs & AI Assistants
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=black)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-8957E5?style=for-the-badge&logo=githubcopilot&logoColor=white)
+</details>
+
+<details open>
+<summary><code>frameworks &amp; platforms</code></summary>
+<br>
+
+![Flutter](https://img.shields.io/badge/Flutter-18181B?style=flat-square&logo=flutter&logoColor=D4D4D8)
+![Laravel](https://img.shields.io/badge/Laravel-18181B?style=flat-square&logo=laravel&logoColor=D4D4D8)
+![Blazor](https://img.shields.io/badge/Blazor-18181B?style=flat-square&logo=blazor&logoColor=D4D4D8)
+![Firebase](https://img.shields.io/badge/Firebase-18181B?style=flat-square&logo=firebase&logoColor=D4D4D8)
+
+</details>
+
+<details>
+<summary><code>tools, editors &amp; ai</code></summary>
+<br>
+
+![Git](https://img.shields.io/badge/Git-141414?style=flat-square&logo=git&logoColor=A1A1AA)
+![VS Code](https://img.shields.io/badge/VS%20Code-141414?style=flat-square&logo=visual-studio-code&logoColor=A1A1AA)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-141414?style=flat-square&logo=visual-studio&logoColor=A1A1AA)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-141414?style=flat-square&logo=android-studio&logoColor=A1A1AA)
+![Figma](https://img.shields.io/badge/Figma-141414?style=flat-square&logo=figma&logoColor=A1A1AA)
+![Claude](https://img.shields.io/badge/Claude-141414?style=flat-square&logo=claude&logoColor=A1A1AA)
+![Gemini](https://img.shields.io/badge/Gemini-141414?style=flat-square&logo=googlegemini&logoColor=A1A1AA)
+![Copilot](https://img.shields.io/badge/Copilot-141414?style=flat-square&logo=githubcopilot&logoColor=A1A1AA)
+
+</details>
 
 ---
 
 <div align="center">
 
-**En constante exploración **
+`discipline over hype · still figuring things out`
 
 </div>
